@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oussama.dev — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Layout Container -->
+ <main class="portfolio-container">
+    
+    <aside class="global-sidebar">
+      <div class="sidebar-top">
+        <a href="#" class="sidebar-logo" id="logo-home-link">Ryze.dev</a>
+        
+        <nav class="sidebar-nav">
+          <a href="#about" class="nav-item active">About</a>
+        </nav>
+        
+        <div class="sidebar-group">
+          <span class="group-label">Projects</span>
+          <ul class="group-list">
+            <li><a href="#work" class="group-item" data-target="ax-prod">AX PROD</a></li>
+            <li><a href="#work" class="group-item" data-target="w-real-estate">W REAL ESTATE</a></li>
+          </ul>
+        </div>
+        
+        <div class="sidebar-group">
+          <span class="group-label">Contact</span>
+          <ul class="group-list">
+            <li>
+              <a href="https://github.com/oussama1603" target="_blank" class="group-item contact-link">
+                <span class="contact-left">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  GitHub
+                </span>
+                <span class="arrow-icon">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/oussama-issaad-8b3a8a313/" target="_blank" class="group-item contact-link">
+                <span class="contact-left">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  LinkedIn
+                </span>
+                <span class="arrow-icon">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/Oussama131361" target="_blank" class="group-item contact-link">
+                <span class="contact-left">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+                  X
+                </span>
+                <span class="arrow-icon">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ryze.dev00/" target="_blank" class="group-item contact-link">
+                <span class="contact-left">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                  Instagram
+                </span>
+                <span class="arrow-icon">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:oussama.dev00@gmail.com" class="group-item contact-link">
+                <span class="contact-left">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="link-icon"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  Email
+                </span>
+                <span class="arrow-icon">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="sidebar-bottom">
+        <span class="copyright">© 2026</span>
+      </div>
+    </aside>
+
+   <!-- 2. MAIN SCROLLABLE CONTENT (RIGHT PANEL) -->
+    <div class="main-content">
+
+      <!-- =================================================================
+           VIEW: HOME
+           ================================================================= -->
+      <div id="view-home" class="portfolio-view">
+        <section id="about" class="hero-block">
+          <div class="profile-avatar-frame">
+            <div class="avatar-greybox">
+              <img src="avatar.jpg" alt="Profile avatar" class="avatar-img">
+            </div>
+          </div>
+          <h1 class="hero-headline">Full-stack web developer with focus on craft and detailed execution & Cybersecurity student.</h1>
+          <p class="hero-subline">I design and build digital products & visual interfaces — Welcome to my small corner of web.</p>
+          <div class="hero-widgets">
+            <span class="location" style="display: flex; align-items: center; gap: 0.4rem;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Laghouat, Algeria
+            </span>
+            <span class="widget-divider"></span>
+            <span id="live-clock" style="display: flex; align-items: center; gap: 0.4rem;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              00:00:00 PM
+            </span>
+          </div>
+        </section>
+
+        <section id="work" class="content-section" style="margin-top: 6.5rem;">
+          <h2 class="section-label">Selected Work</h2>
+
+          <!-- Project Card: AX PROD -->
+          <article class="project-card" id="trigger-ax-prod" style="margin-bottom: 2.5rem;">
+            <div class="project-image-frame">
+              <img src="ax-prod.png" alt="AX PROD Cinematic UI" class="project-image" loading="lazy">
+            </div>
+            <div class="project-meta-row">
+              <span class="col-primary">AX PROD</span>
+              <span class="col-secondary">Frontend Design / Cinematic UI</span>
+              <span class="col-meta">2026</span>
+            </div>
+          </article>
+
+          <!-- Project Card: W REAL ESTATE (sibling, not nested inside AX PROD) -->
+          <article class="project-card" id="trigger-w-real-estate">
+            <div class="project-image-frame">
+              <img src="real-estate3.png" alt="W REAL ESTATE Platform Overview" class="project-image" loading="lazy">
+            </div>
+            <div class="project-meta-row">
+              <span class="col-primary">W REAL ESTATE</span>
+              <span class="col-secondary">Real Estate Platform / Frontend & Backend</span>
+              <span class="col-meta">2026</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="content-section" style="margin-top: 6.5rem;">
+          <h2 class="section-label">Stack & Tools</h2>
+          <div class="table-rows">
+            <div class="grid-row">
+              <span class="col-primary">Languages</span>
+              <span class="col-secondary">HTML, CSS, JavaScript, Java, C++, SQL</span>
+              <span class="col-meta">Core</span>
+            </div>
+            <div class="grid-row">
+              <span class="col-primary">Architecture</span>
+              <span class="col-secondary">React, Next.js, Node.js, Express.js</span>
+              <span class="col-meta">Full-Stack</span>
+            </div>
+            <div class="grid-row">
+              <span class="col-primary">Data & Tools</span>
+              <span class="col-secondary">PostgreSQL, GitHub Desktop, Postman</span>
+              <span class="col-meta">Engine</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- =================================================================
+           VIEW: AX PROD CASE STUDY (single instance, no duplicates)
+           ================================================================= -->
+      <div id="view-project-ax-prod" class="portfolio-view">
+
+        <div class="case-hero-banner">
+          <img src="ax-prod.png" alt="AX PROD Widescreen Interface" class="case-banner-img">
+        </div>
+
+        <div class="case-body-wrapper">
+
+          <button class="back-navigation-btn">
+            <span class="back-arrow">&larr;</span> Back to Overview
+          </button>
+
+          <section class="case-header-block">
+            <h1 class="case-main-title">AX PROD, Cinematic Dark UI & Frontend Architecture</h1>
+
+            <div class="case-spec-grid">
+              <div class="spec-column">
+                <span class="spec-label">Timeline / Location</span>
+                <span class="spec-value">June 2026 / Laghouat, Algeria</span>
+              </div>
+              <div class="spec-column">
+                <span class="spec-label">Role / Context</span>
+                <span class="spec-value">Lead Frontend Developer & Interaction Designer</span>
+              </div>
+            </div>
+          </section>
+
+          <p class="narrative-p" style="margin-top: 2rem;">
+            At <strong>AX PROD</strong>, I engineered an ultra-high-end responsive digital home for a high-end creative media agency. The entire core design direction revolves around structural dark typography elements, striking image-frame containers, and cinematic contrast scales that command attention immediately.
+          </p>
+
+          <div class="layout-row-split img-left">
+            <div class="layout-media-frame">
+              <img src="ax-prod2.png" alt="AX PROD interface details" class="case-showcase-img">
+            </div>
+            <div class="layout-text-frame">
+              <h3 class="layout-block-title">Cinematic Alignment</h3>
+              <p class="narrative-p">The left structural framing balances the core content stream. By rendering high-contrast media elements opposite pure layout explanations, the agency design demands immediate gaze attention while maintaining extreme editorial whitespace ratios.</p>
+            </div>
+          </div>
+
+          <div class="layout-row-split img-right">
+            <div class="layout-text-frame">
+              <h3 class="layout-block-title">Frontend Performance</h3>
+              <p class="narrative-p">Under the dark design engine sits modular, light component logic. Dom trees are structurally optimized to isolate heavy media components, securing instantaneous rendering speeds on mobile and desktop viewports alike.</p>
+            </div>
+            <div class="layout-media-frame">
+              <img src="ax-prod3.png" alt="Performance telemetry chart" class="case-showcase-img">
+            </div>
+          </div>
+
+          <div class="layout-row-center-70">
+            <div class="showcase-img-70-frame">
+              <img src="ax-prod4.png" alt="Responsive viewport presentation" class="case-showcase-img-70">
+            </div>
+            <div class="layout-text-center-frame">
+              <p class="narrative-p text-center">The full platform concept was benchmarked and polished, achieving an impeccable scale for interaction fluid mechanics across production testing environments.</p>
+            </div>
+          </div>
+
+        </div> <!-- End Case Body Wrapper -->
+      </div> <!-- End AX PROD Case Study View -->
+
+      <!-- =================================================================
+           VIEW: W REAL ESTATE CASE STUDY (own view, routed independently)
+           ================================================================= -->
+      <div id="view-project-w-real-estate" class="portfolio-view">
+
+        <div class="case-hero-banner">
+          <img src="real-estate1.png" alt="W REAL ESTATE Widescreen Interface" class="case-banner-img">
+        </div>
+
+        <div class="case-body-wrapper">
+
+          <button class="back-navigation-btn">
+            <span class="back-arrow">&larr;</span> Back to Overview
+          </button>
+
+          <section class="case-header-block">
+            <h1 class="case-main-title">W REAL ESTATE, A Seamless Digital Marketplace for Property Discovery</h1>
+
+            <div class="case-spec-grid">
+              <div class="spec-column">
+                <span class="spec-label">Timeline / Client</span>
+                <span class="spec-value">Q2 2026 / W Groups Real Estate</span>
+              </div>
+              <div class="spec-column">
+                <span class="spec-label">Role / Context</span>
+                <span class="spec-value">UI/UX Engineer, Frontend & Backend</span>
+              </div>
+            </div>
+          </section>
+
+          <p class="narrative-p" style="margin-top: 2rem;">
+            The mission for <strong>W REAL ESTATE</strong> was to redefine property browsing by merging clean geometric layouts with fluid interactivity. The design addresses complex filtering mechanisms — allowing users to filter across location, property style, and pricing variants with minimal effort.
+          </p>
+
+          <!-- VERTICAL 80% WIDTH IMAGE STACK -->
+          <div class="layout-vertical-stack-80" style="margin-top: 4rem;">
+
+            <div class="showcase-img-80-frame">
+              <img src="real-estate1.png" alt="Desktop and Mobile web layout presentation" class="case-showcase-img-80">
+              <div class="img-caption-strip">
+                <span class="caption-num">01 //</span>
+                <span class="caption-txt">Cross-platform layout adaptability and responsive viewport continuity.</span>
+              </div>
+            </div>
+
+            <div class="showcase-img-80-frame">
+              <img src="real-estate2.png" alt="Mobile navigation steps flow" class="case-showcase-img-80">
+              <div class="img-caption-strip">
+                <span class="caption-num">02 //</span>
+                <span class="caption-txt">Mobile listing navigation architecture, featuring a modular detail grid.</span>
+              </div>
+            </div>
+
+            <div class="showcase-img-80-frame">
+              <img src="real-estate3.png" alt="Angled display presenting search workflows" class="case-showcase-img-80">
+              <div class="img-caption-strip">
+                <span class="caption-num">03 //</span>
+                <span class="caption-txt">Close-up view of specialized search filtering cards and interface interaction details.</span>
+              </div>
+            </div>
+
+            <div class="showcase-img-80-frame">
+              <img src="real-estate4.png" alt="External billboard visual design component" class="case-showcase-img-80">
+              <div class="img-caption-strip">
+                <span class="caption-num">04 //</span>
+                <span class="caption-txt">Visual concept application across wide-format digital displays.</span>
+              </div>
+            </div>
+
+          </div> <!-- End Vertical Stack -->
+
+        </div> <!-- End Case Body Wrapper -->
+      </div> <!-- End W REAL ESTATE Case Study View -->
+
+    </div> <!-- End Main Content -->
+
+  </main>
+
+  <!-- Link JavaScript at the very bottom -->
+  <script src="script.js"></script>
+</body>
+</html>
