@@ -1,146 +1,92 @@
 /* ==========================================================================
-   portfolio interaction engine
-   built by oussama.dev | 2026
+   Ryze.dev — portfolio interactions
+   Hash router (#/, #/ax-prod, #/w-real-estate), copy link, live clock,
+   mobile sidebar.
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  const views = document.querySelectorAll('.view');
+  const sidebar = document.getElementById('sidebar');
+  const scrim = document.getElementById('scrim');
+  const crumbs = document.querySelector('.crumbs');
+  const crumbCurrent = document.getElementById('crumb-current');
+  const baseTitle = 'Ryze.dev — Oussama Issaad';
 
-  // 1. DOM Element Node Matrix Links
-  const viewHome = document.getElementById('view-home');
-  const viewProjectAX = document.getElementById('view-project-ax-prod');
-  const viewProjectW = document.getElementById('view-project-w-real-estate');
-
-  const triggerAX = document.getElementById('trigger-ax-prod');
-  const triggerW = document.getElementById('trigger-w-real-estate');
-
-  const sidebarLinks = document.querySelectorAll('.group-item[data-target]');
-  const backButtons = document.querySelectorAll('.back-navigation-btn');
-  const logoHomeLink = document.getElementById('logo-home-link');
-
-  // 2a. Custom eased scroll — the native `behavior: 'smooth'` scroll
-  // finishes almost instantly on short pages, which reads as a "snap".
-  // This runs the scroll over a fixed duration with easing instead.
-  function smoothScrollTo(targetY, duration = 700) {
-    const startY = window.scrollY;
-    const distance = targetY - startY;
-    if (distance === 0) return;
-
-    let startTime = null;
-
-    function easeInOutCubic(t) {
-      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-    }
-
-    function step(timestamp) {
-      if (startTime === null) startTime = timestamp;
-      const elapsed = timestamp - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      window.scrollTo(0, startY + distance * easeInOutCubic(progress));
-      if (progress < 1) requestAnimationFrame(step);
-    }
-
-    requestAnimationFrame(step);
+  // ---------- Router ----------
+  function currentRoute() {
+    const hash = window.location.hash.replace(/^#/, '');
+    return hash.startsWith('/') ? hash : '/';
   }
 
-  // 2b. Cinematic View Router Engine (Asynchronous Cross-Fade)
-  // Every navigation action goes through this single function so only
-  // one project view is ever visible at a time.
-  function switchView(targetView) {
-    if (!targetView) return;
+  function render() {
+    const route = currentRoute();
+    let target = document.querySelector(`.view[data-route="${route}"]`);
+    if (!target) target = document.getElementById('view-home');
 
-    const currentView = document.querySelector('.portfolio-view.is-visible');
+    views.forEach((v) => v.classList.toggle('is-active', v === target));
 
-    // Already on the requested view — nothing to do.
-    if (currentView === targetView) return;
+    // Breadcrumb + document title
+    const title = target.dataset.title;
+    crumbs.classList.toggle('has-crumb', Boolean(title));
+    crumbCurrent.textContent = title || '';
+    document.title = title ? `${title} — Ryze.dev` : baseTitle;
 
-    if (currentView) {
-      // Phase 1: Fade out current view and begin the smooth scroll
-      // at the same time, so the page glides up as the old content fades.
-      currentView.classList.remove('is-visible');
-      smoothScrollTo(0, 700);
-
-      // Phase 2: Wait for fade out transition to complete
-      setTimeout(() => {
-        currentView.classList.remove('is-displayed');
-
-        // Phase 3: Inject new view into layout fully transparent
-        targetView.classList.add('is-displayed');
-
-        // Force browser repaint calculation to prevent snapping mechanics
-        targetView.offsetHeight;
-
-        // Phase 4: Glide and fade into view position
-        targetView.classList.add('is-visible');
-      }, 350);
-    } else {
-      targetView.classList.add('is-displayed');
-      targetView.offsetHeight;
-      targetView.classList.add('is-visible');
-    }
-  }
-
-  // 3. Mount Home Layer on First Load
-  if (viewHome) {
-    viewHome.classList.add('is-displayed');
-    setTimeout(() => viewHome.classList.add('is-visible'), 50);
-  }
-
-  // 4. Router Action Event Handlers
-
-  // Project cards on the home page
-  if (triggerAX) {
-    triggerAX.addEventListener('click', () => switchView(viewProjectAX));
-  }
-  if (triggerW) {
-    triggerW.addEventListener('click', () => switchView(viewProjectW));
-  }
-
-  // Sidebar shortcuts (data-target attribute decides which project to open)
-  sidebarLinks.forEach((link) => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const target = link.getAttribute('data-target');
-      if (target === 'ax-prod') switchView(viewProjectAX);
-      if (target === 'w-real-estate') switchView(viewProjectW);
+    // Active state in the sidebar
+    document.querySelectorAll('.side-link[data-route]').forEach((link) => {
+      link.classList.toggle('is-active', link.dataset.route === target.dataset.route);
     });
+
+    window.scrollTo(0, 0);
+    closeMenu();
+  }
+
+  window.addEventListener('hashchange', render);
+  render();
+
+  // ---------- Copy link ----------
+  const copyBtn = document.getElementById('copy-btn');
+  const toast = document.getElementById('toast');
+  let toastTimer;
+
+  copyBtn.addEventListener('click', async () => {
+    const url = window.location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      const tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      tmp.remove();
+    }
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
   });
 
-  // Back buttons — every case study view has one, all return home
-  backButtons.forEach((btn) => {
-    btn.addEventListener('click', () => switchView(viewHome));
+  // ---------- Mobile sidebar ----------
+  function openMenu() {
+    sidebar.classList.add('open');
+    scrim.classList.add('show');
+  }
+  function closeMenu() {
+    sidebar.classList.remove('open');
+    scrim.classList.remove('show');
+  }
+  document.getElementById('menu-btn').addEventListener('click', openMenu);
+  scrim.addEventListener('click', closeMenu);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+
+  // ---------- Live clock (Algeria time) ----------
+  const clock = document.getElementById('live-clock');
+  const formatter = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Africa/Algiers',
+    hour: 'numeric',
+    minute: '2-digit',
+    hour12: true,
   });
-
-  // Logo — clicking "oussama.dev" always takes you back to the home page
-  if (logoHomeLink) {
-    logoHomeLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      switchView(viewHome);
-    });
-  }
-
-  // 5. Running Clock Engine
-  function runLiveClock() {
-    const clockContainer = document.getElementById('live-clock');
-    if (!clockContainer) return;
-
-    const options = {
-      timeZone: 'Africa/Algiers',
-      hour: '2-digit',
-      minute: '2-digit',
-      second: '2-digit',
-      hour12: true
-    };
-
-    const formatter = new Intl.DateTimeFormat('en-US', options);
-
-    setInterval(() => {
-      const now = new Date();
-      clockContainer.innerHTML = `
-        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        ${formatter.format(now)}
-      `;
-    }, 1000);
-  }
-
-  runLiveClock();
+  function tick() { clock.textContent = formatter.format(new Date()); }
+  tick();
+  setInterval(tick, 1000);
 });
