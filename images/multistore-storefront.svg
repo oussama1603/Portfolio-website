@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#1b0b45" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#ede9fe"/>
+  <circle cx="1040" cy="90" r="240" fill="#ddd6fe"/>
+  <circle cx="120" cy="760" r="200" fill="#ddd6fe"/>
+
+  <!-- Phone 1: storefront -->
+  <g transform="translate(150 70)">
+    <g filter="url(#sh)"><rect width="300" height="640" rx="44" fill="#16112a"/></g>
+    <rect x="12" y="12" width="276" height="616" rx="34" fill="#fff"/>
+    <rect x="110" y="22" width="80" height="22" rx="11" fill="#16112a"/>
+    <text x="34" y="86" font-size="17" font-weight="700" fill="#1e1638">Northwind</text>
+    <rect x="236" y="70" width="28" height="22" rx="6" fill="#ede9fe"/>
+    <rect x="28" y="110" width="244" height="150" rx="16" fill="#7c3aed"/>
+    <text x="48" y="160" font-size="20" font-weight="700" fill="#fff">Winter drop</text>
+    <text x="48" y="186" font-size="13" fill="#e9e3ff">Up to 30% off outerwear</text>
+    <rect x="48" y="208" width="96" height="32" rx="9" fill="#fff"/>
+    <text x="96" y="229" text-anchor="middle" font-size="13" font-weight="600" fill="#4c1d95">Shop now</text>
+    <text x="28" y="296" font-size="15" font-weight="600" fill="#1e1638">Featured</text>
+    <rect x="28" y="312" width="116" height="120" rx="12" fill="#f4f1fb"/>
+    <rect x="156" y="312" width="116" height="120" rx="12" fill="#f4f1fb"/>
+    <rect x="56" y="336" width="60" height="70" rx="10" fill="#c4b5fd"/>
+    <rect x="184" y="336" width="60" height="70" rx="10" fill="#a78bfa"/>
+    <text x="28" y="456" font-size="13" font-weight="600" fill="#1e1638">Wool coat</text>
+    <text x="28" y="476" font-size="13" fill="#7c3aed">$129</text>
+    <text x="156" y="456" font-size="13" font-weight="600" fill="#1e1638">Trail boots</text>
+    <text x="156" y="476" font-size="13" fill="#7c3aed">$89</text>
+    <rect x="28" y="500" width="116" height="90" rx="12" fill="#f4f1fb"/>
+    <rect x="156" y="500" width="116" height="90" rx="12" fill="#f4f1fb"/>
+  </g>
+
+  <!-- Phone 2: product with variants -->
+  <g transform="translate(470 40)">
+    <g filter="url(#sh)"><rect width="300" height="680" rx="44" fill="#16112a"/></g>
+    <rect x="12" y="12" width="276" height="656" rx="34" fill="#fff"/>
+    <rect x="110" y="22" width="80" height="22" rx="11" fill="#16112a"/>
+    <rect x="28" y="66" width="244" height="230" rx="16" fill="#f4f1fb"/>
+    <rect x="96" y="100" width="108" height="160" rx="14" fill="#c4b5fd"/>
+    <text x="28" y="334" font-size="19" font-weight="700" fill="#1e1638">Wool coat</text>
+    <text x="28" y="362" font-size="17" font-weight="600" fill="#7c3aed">$129.00</text>
+    <text x="28" y="398" font-size="13" fill="#8a83a3">Size</text>
+    <g font-size="13" font-weight="600" text-anchor="middle">
+      <rect x="28" y="410" width="50" height="34" rx="9" fill="#fff" stroke="#e2ddf0"/><text x="53" y="432" fill="#1e1638">S</text>
+      <rect x="86" y="410" width="50" height="34" rx="9" fill="#7c3aed"/><text x="111" y="432" fill="#fff">M</text>
+      <rect x="144" y="410" width="50" height="34" rx="9" fill="#fff" stroke="#e2ddf0"/><text x="169" y="432" fill="#1e1638">L</text>
+      <rect x="202" y="410" width="50" height="34" rx="9" fill="#fff" stroke="#e2ddf0"/><text x="227" y="432" fill="#1e1638">XL</text>
+    </g>
+    <text x="28" y="476" font-size="13" fill="#8a83a3">Color</text>
+    <circle cx="44" cy="502" r="14" fill="#4c1d95" stroke="#fff" stroke-width="3"/>
+    <circle cx="44" cy="502" r="17" fill="none" stroke="#7c3aed" stroke-width="2"/>
+    <circle cx="84" cy="502" r="14" fill="#1e1638"/>
+    <circle cx="124" cy="502" r="14" fill="#d6cfe6"/>
+    <rect x="28" y="560" width="244" height="48" rx="12" fill="#7c3aed"/>
+    <text x="150" y="590" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Add to cart</text>
+  </g>
+
+  <!-- Phone 3: checkout DZD -->
+  <g transform="translate(790 70)">
+    <g filter="url(#sh)"><rect width="300" height="640" rx="44" fill="#16112a"/></g>
+    <rect x="12" y="12" width="276" height="616" rx="34" fill="#fff"/>
+    <rect x="110" y="22" width="80" height="22" rx="11" fill="#16112a"/>
+    <text x="34" y="90" font-size="19" font-weight="700" fill="#1e1638">Checkout</text>
+    <text x="28" y="130" font-size="12" fill="#8a83a3">Wilaya</text>
+    <rect x="28" y="140" width="244" height="40" rx="10" fill="#fff" stroke="#e2ddf0"/>
+    <text x="42" y="165" font-size="13" fill="#1e1638">16 — Alger</text>
+    <text x="28" y="208" font-size="12" fill="#8a83a3">Delivery</text>
+    <rect x="28" y="218" width="244" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+    <circle cx="48" cy="240" r="7" fill="#7c3aed"/>
+    <text x="64" y="245" font-size="13" font-weight="600" fill="#1e1638">Home delivery</text>
+    <text x="258" y="245" text-anchor="end" font-size="13" fill="#4c1d95">400 DA</text>
+    <rect x="28" y="270" width="244" height="44" rx="10" fill="#fff" stroke="#e2ddf0"/>
+    <circle cx="48" cy="292" r="7" fill="none" stroke="#c9c2dd" stroke-width="2"/>
+    <text x="64" y="297" font-size="13" fill="#1e1638">Stop desk</text>
+    <text x="258" y="297" text-anchor="end" font-size="13" fill="#6b6385">250 DA</text>
+    <text x="28" y="350" font-size="12" fill="#8a83a3">Payment</text>
+    <rect x="28" y="360" width="244" height="44" rx="10" fill="#fff" stroke="#e2ddf0"/>
+    <text x="44" y="387" font-size="13" fill="#1e1638">Cash on delivery</text>
+    <line x1="28" y1="440" x2="272" y2="440" stroke="#ece9f5"/>
+    <text x="28" y="472" font-size="14" fill="#6b6385">Total</text>
+    <text x="272" y="472" text-anchor="end" font-size="17" font-weight="700" fill="#1e1638">12,400 DA</text>
+    <rect x="28" y="520" width="244" height="48" rx="12" fill="#7c3aed"/>
+    <text x="150" y="550" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Place order</text>
+  </g>
+</svg>

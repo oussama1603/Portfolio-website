@@ -385,6 +385,41 @@ a.row:hover { background: var(--bg-elev); padding-left: 12px; padding-right: 12p
 
 .tone-dark { background: #0d0d0d; }
 .tone-light { background: #e9e6e1; }
+.tone-violet { background: #ede9fe; }
+
+.logo-ecom { background: #7c3aed; color: #fff; font-size: 0.9rem; }
+
+/* GitHub demo button */
+.case-actions { margin-top: 32px; }
+
+.demo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border-radius: 12px;
+  background: var(--text);
+  color: #111;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  border: 1px solid var(--text);
+  transition: background 0.25s ease, color 0.25s ease, transform 0.3s var(--ease);
+}
+.demo-btn:hover { background: transparent; color: var(--text); transform: translateY(-2px); }
+.demo-arrow { display: inline-block; transition: transform 0.3s var(--ease); }
+.demo-btn:hover .demo-arrow { transform: translate(2px, -2px); }
+
+.case-cta {
+  margin-top: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+.case-cta-text { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.03em; }
+.case-cta + .next-card { margin-top: 100px; }
 
 .feature-title {
   font-size: clamp(1.6rem, 2.6vw, 2.15rem);

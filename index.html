@@ -39,6 +39,10 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
             <span>W Real Estate</span>
           </a>
+          <a href="#/e-com-stores" class="side-link" data-route="/e-com-stores">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span>E-Com Stores</span>
+          </a>
         </div>
 
         <div class="side-group">
@@ -137,6 +141,13 @@
                 <span class="row-role">Frontend &amp; Backend</span>
                 <span class="row-date">2026</span>
               </a>
+              <a href="#/e-com-stores" class="row" data-route="/e-com-stores">
+                <span class="row-logo logo-ecom">M</span>
+                <span class="row-name">E-Com Stores</span>
+                <span class="row-slash">/</span>
+                <span class="row-role">Multi-store E-commerce Platform</span>
+                <span class="row-date">2026</span>
+              </a>
             </div>
           </section>
 
@@ -182,6 +193,15 @@
               <p class="showcase-desc">A clean, search-first platform for buying, renting and selling homes.<br>Built the frontend and backend, from listing search to property detail pages.</p>
               <div class="showcase-media">
                 <img src="images/real-estate1.png" alt="W Real Estate website on a laptop and phone" loading="lazy">
+              </div>
+            </a>
+
+            <a href="#/e-com-stores" class="showcase" data-route="/e-com-stores">
+              <h3 class="showcase-title">E-Com Stores</h3>
+              <p class="showcase-sub">Multi-store e-commerce platform</p>
+              <p class="showcase-desc">Create, manage and monitor several online stores from one admin area.<br>Full-stack TypeScript: Next.js storefronts, an Express API and PostgreSQL.</p>
+              <div class="showcase-media">
+                <img src="images/multistore-dashboard.svg" alt="E-Com Stores admin dashboard illustration" loading="lazy">
               </div>
             </a>
           </section>
@@ -300,6 +320,89 @@
               <img src="images/real-estate4.png" alt="Two tilted phones showing the W Real Estate mobile site" loading="lazy">
             </figure>
           </section>
+
+          <a href="#/e-com-stores" class="next-card" data-route="/e-com-stores">
+            <span class="next-label">Next project</span>
+            <span class="next-title">E-Com Stores <span class="next-arrow">→</span></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ============================== VIEW: E-COM STORES ============================== -->
+      <div class="view" id="view-e-com-stores" data-route="/e-com-stores" data-title="E-Com Stores">
+
+        <div class="case-banner">
+          <img src="images/multistore-dashboard.svg" alt="E-Com Stores admin dashboard illustration">
+        </div>
+
+        <div class="page">
+          <header class="case-head">
+            <h1 class="case-title">E-Com Stores</h1>
+            <p class="case-lede">How might one person run five online stores — in different languages and currencies — without five different dashboards? A platform to create, manage and monitor them all from one place.</p>
+            <div class="case-actions">
+              <a href="https://github.com/oussama1603/e-com-stores" target="_blank" rel="noopener" class="demo-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                View demo on GitHub
+                <span class="demo-arrow">↗</span>
+              </a>
+            </div>
+          </header>
+
+          <div class="case-specs">
+            <div class="spec"><span class="spec-label">// Timeline</span><span class="spec-value">December 2026</span></div>
+            <div class="spec"><span class="spec-label">// Role</span><span class="spec-value">Full-stack Developer</span></div>
+            <div class="spec"><span class="spec-label">// Stack</span><span class="spec-value">Next.js, Express, Prisma, PostgreSQL</span></div>
+            <div class="spec"><span class="spec-label">// Platform</span><span class="spec-value">Web — Admin &amp; Storefronts</span></div>
+          </div>
+
+          <section class="case-section">
+            <h2 class="case-h2">One admin, many stores</h2>
+            <p class="case-p">E-Com Stores is a monorepo with three parts: an <strong>Express 5 REST API in TypeScript</strong>, a <strong>Next.js 16 app</strong> that serves both the admin area and every public storefront, and a shared package of Zod schemas that both sides use to validate the same data.</p>
+          </section>
+
+          <section class="feature">
+            <div class="feature-media tone-violet">
+              <img src="images/multistore-dashboard.svg" alt="Dashboard with revenue, orders and a list of stores" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h3 class="feature-title">Every store at a glance</h3>
+              <p class="feature-p">Revenue, orders, page views and stock across all stores in one overview — English, Arabic (RTL), French, German and Algerian stores side by side.</p>
+            </div>
+          </section>
+
+          <section class="feature feature-reverse">
+            <div class="feature-media tone-violet">
+              <img src="images/multistore-storefront.svg" alt="Storefront, product variants and checkout screens on phones" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h3 class="feature-title">Storefronts that sell</h3>
+              <p class="feature-p">A store builder with themes, product variants and packs, and a checkout with Stripe card payments or cash on delivery.</p>
+            </div>
+          </section>
+
+          <section class="case-section">
+            <h2 class="case-h2">Built for Algeria, too</h2>
+            <p class="case-p">DZD stores get delivery prices for all <strong>58 wilayas</strong>, with home and stop-desk rates, and owners can upload their delivery company's price list. Orders can also sync to Google Sheets.</p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="case-h2">AI design from a reference</h2>
+            <p class="case-p">Owners can upload a picture or paste a website address, and Gemini turns it into a theme for the store. The result is saved as a draft to preview before publishing — the store's own name, texts and products never change.</p>
+          </section>
+
+          <section class="case-section">
+            <h2 class="case-h2">Secure by default</h2>
+            <p class="case-p">Passwords are hashed with bcrypt, sessions live in an httpOnly cookie, sign-in is rate limited, and website addresses that point to private networks are refused. Every change runs through type checks, lint and tests in CI.</p>
+          </section>
+
+          <div class="case-cta">
+            <p class="case-cta-text">Want to see the code?</p>
+            <a href="https://github.com/oussama1603/e-com-stores" target="_blank" rel="noopener" class="demo-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              View demo on GitHub
+              <span class="demo-arrow">↗</span>
+            </a>
+          </div>
 
           <a href="#/ax-prod" class="next-card" data-route="/ax-prod">
             <span class="next-label">Next project</span>
