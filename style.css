@@ -50,8 +50,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   justify-content: space-between;
   padding: 28px 14px 20px;
   overflow-y: auto;
+  scrollbar-width: none;          /* Firefox */
+  -ms-overflow-style: none;       /* old Edge */
   z-index: 50;
 }
+.sidebar::-webkit-scrollbar { display: none; } /* Chrome, Safari, Edge */
 
 .brand {
   display: inline-flex;
